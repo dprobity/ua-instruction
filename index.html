@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Amobi Emehelu | Chemical Engineering Instruction</title>
+    <style>
+        :root {
+            --ua-crimson: #9E1B32;
+            --ua-gray: #828A8F;
+            --text-dark: #333;
+            --bg-light: #f9f9f9;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        /* Header / University Branding Style */
+        header {
+            background-color: var(--ua-crimson);
+            color: white;
+            padding: 1.5rem 2rem;
+            border-bottom: 4px solid var(--ua-gray);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 400;
+        }
+
+        header span {
+            font-weight: 700;
+            display: block;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: white;
+            padding: 3rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            border-radius: 4px;
+        }
+
+        /* Profile Section - THE MOST IMPORTANT PART FOR DATACAMP */
+        .profile-header {
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .profile-info h2 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2.2rem;
+            color: var(--text-dark);
+        }
+
+        .role-badge {
+            background-color: #eee;
+            color: var(--ua-crimson);
+            padding: 0.25rem 0.75rem;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        .contact-box {
+            background-color: #f0f4f8;
+            padding: 1rem;
+            border-left: 4px solid var(--ua-crimson);
+            margin-top: 1rem;
+        }
+
+        .contact-box p {
+            margin: 0;
+            font-family: monospace;
+            font-size: 1.1rem;
+        }
+
+        /* Content Sections */
+        h3 {
+            color: var(--ua-crimson);
+            margin-top: 2rem;
+        }
+
+        ul {
+            list-style-type: square;
+        }
+
+        .course-card {
+            border: 1px solid #ddd;
+            padding: 1.5rem;
+            border-radius: 4px;
+            margin-top: 1rem;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 3rem;
+            font-size: 0.8rem;
+            color: #777;
+            padding-bottom: 2rem;
+        }
+
+        @media (max-width: 600px) {
+            .profile-header {
+                flex-direction: column;
+                text-align: center;
+            }
+            .container {
+                padding: 1.5rem;
+                margin: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span>The University of Alabama</span>
+        <h1>College of Engineering</h1>
+    </header>
+
+    <div class="container">
+        
+        <div class="profile-header">
+            <div class="profile-info">
+                <h2>David Amobi Emehelu</h2>
+                <div class="role-badge">Graduate Teaching Assistant & Researcher</div>
+                
+                <div><strong>Department:</strong> Chemical & Biological Engineering</div>
+                <div><strong>Focus:</strong> AI Applications in Chemical Engineering & Computational Science</div>
+
+                <div class="contact-box">
+                    <strong>Institutional Email:</strong><br>
+                    <a href="mailto:daemehelu@ua.edu" style="color: #333; text-decoration: none;">daemehelu@ua.edu</a>
+                </div>
+            </div>
+        </div>
+
+        <section>
+            <h3>Current Instruction Overview</h3>
+            <p>As a Graduate Teaching Assistant at the University of Alabama, I facilitate instruction for undergraduate and graduate coursework focused on computational methods. My teaching objectives involve integrating modern data science tools (Python, R) into traditional chemical engineering curricula.</p>
+            
+            <div class="course-card">
+                <h4>Course Support: Computational Methods in Chemical Engineering</h4>
+                <p><strong>Role:</strong> Teaching Assistant / Lab Instructor</p>
+                <p><strong>Curriculum Integration Plan:</strong></p>
+                <ul>
+                    <li>Utilization of DataCamp for Python upskilling.</li>
+                    <li>Application of Pandas and Scikit-learn for thermodynamic data analysis.</li>
+                    <li>Automated optimization problems using computational logic.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h3>Research & Academic Focus</h3>
+            <p>My current academic research focuses on the intersection of Artificial Intelligence and Process Engineering. I am actively developing systems to optimize workflows in engineering and academic settings, including <em>GradePath</em>, an AI-powered student management application.</p>
+            <p>I am advocating for the DataCamp Classrooms license to provide students with the requisite background in Python to succeed in modern engineering environments.</p>
+        </section>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 David Amobi Emehelu. Department of Chemical and Biological Engineering.<br>
+        The University of Alabama, Tuscaloosa, AL.</p>
+    </div>
+
+</body>
+</html>
